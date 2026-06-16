@@ -118,7 +118,7 @@ typer = { version = "^0.26.7", extras = ["all"] }   # if this changes, also chan
 mypy = "^2.1"
 pyinstrument = "^5.1"
 pyright = "^1.1"
-pytest = "^9.0"
+pytest = "^9.1"
 pytest-cov = "^7.1"
 pytest-flakefinder = "^1.1"
 pre-commit = "^4.6"
